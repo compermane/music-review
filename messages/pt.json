@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Bateria UFSCar",
+    "navigation": {
+      "home": "Início",
+      "crowdfunding": "Vaquinha",
+      "loss": "Prejuízos",
+      "other": "Outras formas de ajudar",
+      "contact": "Contato"
+    }
+  }
+}
