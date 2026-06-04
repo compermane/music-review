@@ -1,7 +1,3 @@
-# SGBUH
-
-Website for the UFSCar drumline (bateria universitária).
-
 ## Stack
 
 - [Next.js 16](https://nextjs.org) (App Router)
@@ -20,7 +16,7 @@ Website for the UFSCar drumline (bateria universitária).
 
 ## pnpm
 
-This project uses [pnpm](Performant NPM, https://pnpm.io) as its package manager. It is faster
+This project uses [pnpm](https://pnpm.io) (Performant NPM) as its package manager. It is faster
 and more disk-efficient than npm or Yarn. If you don't have it installed, you
 can enable it via corepack:
 
