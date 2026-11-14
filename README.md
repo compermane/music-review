@@ -41,17 +41,17 @@ Open [http://localhost:3000](http://localhost:3000) to see the result.
 
 ## Scripts
 
-| Command | Description |
-|---|---|
-| `pnpm dev` | Start the development server |
-| `pnpm build` | Create a production build |
-| `pnpm start` | Start the production server |
-| `pnpm lint` | Run ESLint on all files |
+| Command            | Description                                |
+| ------------------ | ------------------------------------------ |
+| `pnpm dev`         | Start the development server               |
+| `pnpm build`       | Create a production build                  |
+| `pnpm start`       | Start the production server                |
+| `pnpm lint`        | Run ESLint on all files                    |
 | `pnpm lint-staged` | Run ESLint + Prettier on staged files only |
 
 ## Hooks
 
-- **pre-push**: runs `lint-staged` automatically before every push.
+- **pre-commit**: runs `lint-staged` automatically before every commit.
 
 ## Contributing
 
@@ -61,5 +61,5 @@ Open [http://localhost:3000](http://localhost:3000) to see the result.
 4. Make your changes and ensure `pnpm lint` passes.
 5. Push and open a pull request.
 
-Hooks are automatically installed via `husky` on `pnpm install`. The **pre-push**
-hook runs `lint-staged` (ESLint + Prettier) on staged files before every push.
+Hooks are automatically installed via `husky` on `pnpm install`. The **pre-commit**
+hook runs `lint-staged` (ESLint + Prettier) on staged files before every commit.
