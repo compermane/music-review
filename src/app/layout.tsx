@@ -1,5 +1,6 @@
 import './globals.css';
 
+import { Toast } from '@heroui/react';
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
@@ -29,10 +30,13 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+      <body className="min-h-full flex flex-col bg-background text-foreground font-sans">
+        <NextIntlClientProvider>
+          <Toast.Provider />
+          {children}
+        </NextIntlClientProvider>
       </body>
     </html>
   );
