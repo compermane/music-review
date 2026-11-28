@@ -1,0 +1,25 @@
+{
+  "header": {
+    "title": "Bateria UFSCar",
+    "navigation": {
+      "home": "Home",
+      "crowdfunding": "Crowdfunding",
+      "loss": "Losses",
+      "other": "Other ways to help",
+      "contact": "Contact"
+    }
+  },
+  "search": {
+    "placeholder": "Search for artists, songs and albums",
+    "submit": "Search",
+    "submitting": "Searching...",
+    "results": "Results",
+    "noResults": "No tracks found.",
+    "truncated": "Some results are not shown. Refine your search to see more.",
+    "explicit": "Explicit"
+  },
+  "toasts": {
+    "searchFailed": "Something went wrong while searching. Please try again.",
+    "validationFailed": "Enter a valid search term."
+  }
+}
